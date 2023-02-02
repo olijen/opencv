@@ -37,6 +37,7 @@ regular test output
 Collected: ['core_20221017-195300.xml']
 """
 
+import utils.session
 import os
 import argparse
 import logging
